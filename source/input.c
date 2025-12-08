@@ -3225,12 +3225,12 @@ int input_read_parameters_species(struct file_content * pfc,
     pba->Omega0_lambda = param1;
     Omega_tot += pba->Omega0_lambda;
   }
-  // lambda2 - ktcho_iypark - updated with flag4 and param4, 2024.09.24
+  // lambda2 - ktcho_iypark - updated with flag4 and param4, 2025.11.28
   if (flag4 == _TRUE_){
     pba->Omega0_lambda2 = param4;
     Omega_tot += pba->Omega0_lambda2;
   }
-  // lambda3 - ktcho_iypark - updated with flag5 and param5, 2024.09.24
+  // lambda3 - ktcho_iypark - updated with flag5 and param5, 2025.11.28
   if (flag5 == _TRUE_){
     pba->Omega0_lambda3 = param5;
     Omega_tot += pba->Omega0_lambda3;
