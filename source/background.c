@@ -598,7 +598,8 @@ p_tot -=0.00000017 * pow(pba->H0,2) / pow(a,4)-0.013 * pow(pba->H0,2) / pow(a,2)
   /** - compute derivative of H with respect to conformal time */
   pvecback[pba->index_bg_H_prime] = - (3./2.) * (rho_tot + p_tot) * a + pba->K/a;
 
-  /* OL2 and OL3 (iypark, 2026.12.30): they enter H as a^-4 and a^-2 while p_tot uses
+  /* OL2 and OL3 (iypark, 2026.12.30; H_prime issue found with the help of Claude):
+     they enter H as a^-4 and a^-2 while p_tot uses
      p=-rho for them, so the formula above misses their time dependence. The two terms
      below make H_prime the exact conformal-time derivative of the H defined above. */
   if (pba->has_lambda2 == _TRUE_) {
