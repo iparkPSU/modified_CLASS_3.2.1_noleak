@@ -5839,9 +5839,9 @@ int input_default_params(struct background *pba,
   /*pba->Omega0_lambda = 1.-0.00000017+0.013-pba->Omega0_k-pba->Omega0_g-pba->Omega0_ur-pba->Omega0_b-pba->Omega0_cdm-pba->Omega0_ncdm_tot-pba->Omega0_dcdmdr - pba->Omega0_idr -pba->Omega0_idm;*/
   pba->Omega0_lambda = 1.-pba->Omega0_k-pba->Omega0_g-pba->Omega0_ur-pba->Omega0_b-pba->Omega0_cdm-pba->Omega0_ncdm_tot-pba->Omega0_dcdmdr - pba->Omega0_idr -pba->Omega0_idm;
   // lambda2 - ktcho_iypark 2024.09.24
-  pba->Omega0_lambda -= pba->Omega0_lambda2;  
+  pba->Omega0_lambda2 = 0.; /* default value (iypark, 2026.12.30) */
   // lambda3 - ktcho_iypark 2024.09.24
-  pba->Omega0_lambda -= pba->Omega0_lambda3;  
+  pba->Omega0_lambda3 = 0.; /* default value (iypark, 2026.12.30) */
 
 
   /** 8.a) Omega fluid */
